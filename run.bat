@@ -1,0 +1,1 @@
+"C:\\Users\\letua\\Desktop\\OOP btn\\he-thong-gia-su\\hethong.exe" < "C:\\Users\\letua\\Desktop\\OOP btn\\he-thong-gia-su\\dulieu_v3.txt" > "C:\\Users\\letua\\Desktop\\OOP btn\\he-thong-gia-su\\out.txt" 2> "C:\\Users\\letua\\Desktop\\OOP btn\\he-thong-gia-su\\err.txt"
